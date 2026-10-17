@@ -28,6 +28,7 @@
 
 
 ### 🎵 AI Music Projects
+I am also a music lover, which made me create my own AI music artist to propagate my ideas through music and storytelling.
 
 * **[Solomon Ghandi](https://www.solomonghandi.online/)** – AI-powered Hip-Hop artist exploring algorithmic rhythm, storytelling, and lyrical depth.
 * **[Yahweh Music](https://www.yahwehmusic.online/)** – AI-powered Gospel music project bringing together technology and inspirational sound.
