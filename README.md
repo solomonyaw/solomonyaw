@@ -27,6 +27,12 @@
 * **Regional Activity:** Ranked among active contributors on the [Ghana GitHub Committers Leaderboard](https://committers.top/ghana.html)[span_2](start_span)[span_2](end_span).
 
 
+### 🎵 AI Music Projects
+
+* **[Solomon Ghandi](https://www.solomonghandi.online/)** – AI-powered Hip-Hop artist exploring algorithmic rhythm, storytelling, and lyrical depth.
+* **[Yahweh Music](https://www.yahwehmusic.online/)** – AI-powered Gospel music project bringing together technology and inspirational sound.
+
+
 - 🔭 I’m currently working on **A mobile advertising app called Handbill**
 
 - 👨‍💻 My Project website: [http://www.handbillapp.com/](http://www.handbillapp.com/)
