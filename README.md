@@ -26,6 +26,10 @@
 * **GitHub Username:** `solomonyaw`[span_1](start_span)[span_1](end_span)
 * **Regional Activity:** Ranked among active contributors on the [Ghana GitHub Committers Leaderboard](https://committers.top/ghana.html)[span_2](start_span)[span_2](end_span).
 
+# Synergetic Operating System
+[![Project Website](https://img.shields.io/badge/website-synergetic--os.github.io-blue)](https://synergetic-os.github.io/)
+Founder and lead developer of the Synergetic Operating System, pioneering topology-driven, low-level system software development in Rust.
+
 
 ### 🎵 AI Music Projects
 I am also a music lover, which made me create my own AI music artist to propagate my ideas through music and storytelling.
