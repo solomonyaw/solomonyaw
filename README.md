@@ -37,6 +37,20 @@ I am also a music lover, which made me create my own AI music artist to propagat
 * **[Solomon Ghandi](https://www.solomonghandi.online/)** – AI-powered Hip-Hop artist exploring algorithmic rhythm, storytelling, and lyrical depth.
 * **[Yahweh Music](https://www.yahwehmusic.online/)** – AI-powered Gospel music project bringing together technology and inspirational sound.
 
+# 📖 My Autobiography
+
+Welcome to the official repository of my autobiography, **_A Life of Curiosity, Creativity and Innovation: The Journey of Solomon Yaw Adeklo._**
+
+Explore my personal journey, educational experiences, entrepreneurial ventures, creative projects, and passion for technology and innovation.
+
+### 🌐 Explore & Read
+
+- [Visit Autobiography Website](https://solomonyaw.github.io/Autobiography/index.html)
+- [Read the Complete Book](https://solomonyaw.github.io/Autobiography/read-book.html)
+
+**Author:** [Solomon Yaw Adeklo](https://www.solomonadeklo.com/)
+
+*The pursuit of knowledge never ends. The journey of innovation continues!*
 
 - 🔭 I’m currently working on **A mobile advertising app called Handbill**
 
